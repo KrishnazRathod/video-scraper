@@ -1,0 +1,23 @@
+{
+  "name": "video-scraper-project",
+  "version": "1.0.0",
+  "description": "CLI utility for scraping and downloading publicly accessible videos",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "scrape": "node src/index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "scraper",
+    "video",
+    "puppeteer"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "puppeteer": "^24.31.0"
+  }
+}
